@@ -1,0 +1,23 @@
+{
+  "id": "logo-reveal",
+  "name": "Logo Reveal",
+  "version": "1.0",
+  "preview": {
+    "thumbnail": "logo-reveal.png",
+    "video": "logo-reveal.mp4",
+    "durationSec": 7
+  },
+  "editable": [
+    { "key": "logo", "label": "Logo", "type": "image" },
+    { "key": "subtitle", "label": "Subtitle", "type": "text", "default": "Your Brand" }
+  ],
+  "aeBinding": {
+    "projectId": "ae_project_002",
+    "fields": {
+      "logo": "EG_LOGO",
+      "subtitle": "EG_SUBTITLE"
+    }
+  },
+  "createdAt": "2025-10-01T00:00:00Z",
+  "updatedAt": "2025-10-01T00:00:00Z"
+}

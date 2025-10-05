@@ -1,0 +1,23 @@
+{
+  "id": "simple-intro",
+  "name": "Simple Intro",
+  "version": "1.0",
+  "preview": {
+    "thumbnail": "simple-intro.png",
+    "video": "simple-intro.mp4",
+    "durationSec": 5
+  },
+  "editable": [
+    { "key": "title", "label": "Title", "type": "text", "default": "Hello" },
+    { "key": "color1", "label": "Main Color", "type": "color", "default": "#FF0000" }
+  ],
+  "aeBinding": {
+    "projectId": "ae_project_001",
+    "fields": {
+      "title": "EG_TITLE",
+      "color1": "EG_COLOR1"
+    }
+  },
+  "createdAt": "2025-10-01T00:00:00Z",
+  "updatedAt": "2025-10-01T00:00:00Z"
+}

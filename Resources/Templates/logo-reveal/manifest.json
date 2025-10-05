@@ -1,0 +1,25 @@
+{
+  "id": "logo-reveal",
+  "name": "Logo Reveal",
+  "version": "1.0",
+  "preview": {
+    "thumbnail": "preview/thumbnail.png",
+    "video": "preview/video.mp4",
+    "durationSec": 7
+  },
+  "editable": [
+    { "key": "subtitle", "label": "Subtitle", "type": "text", "default": "Your tagline" },
+    { "key": "color1", "label": "Background Color", "type": "color", "default": "#1E1E1E" },
+    { "key": "color2", "label": "Accent Color", "type": "color", "default": "#5B7CFF" },
+    { "key": "logo", "label": "Logo", "type": "image" }
+  ],
+  "aeBinding": {
+    "projectId": "AE_LOGOREVEAL_001",
+    "fields": {
+      "subtitle": "EG_SUBTITLE",
+      "color1": "EG_COLOR1",
+      "color2": "EG_COLOR2",
+      "logo": "EG_LOGO"
+    }
+  }
+}

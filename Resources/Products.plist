@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+    <dict>
+        <key>id</key>
+        <string>credits.5</string>
+        <key>title</key>
+        <string>5 Credits</string>
+        <key>price</key>
+        <string>0.99</string>
+    </dict>
+    <dict>
+        <key>id</key>
+        <string>credits.20</string>
+        <key>title</key>
+        <string>20 Credits</string>
+        <key>price</key>
+        <string>2.99</string>
+    </dict>
+</array>
+</plist>
